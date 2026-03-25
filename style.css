@@ -1,0 +1,29 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: sans-serif;}
+.title{
+    padding: 20px;
+    margin: 30px;
+    text-align: center;
+}
+.btn{
+    padding: 20px;
+    margin: 30px;
+    text-align: center;
+    position: relative;
+    left: 435px;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    border-style: none;
+    box-shadow: 0px 4px 6px rgba(0,0,0 ,0.2);
+}
+.text{
+    position: relative;
+    left: 375px;
+    width: 580px;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+}
